@@ -11,6 +11,7 @@ Abra `index.html` em um navegador moderno. Não é necessário instalar dependê
 - Página inicial para apresentar a proposta e os públicos atendidos.
 - Acesso à demonstração residencial ou empresarial.
 - Alternância de perfil entre residência e empresa, com exemplos diferentes de câmeras e eventos.
+- Cena ilustrada de CFTV com pessoas animadas caminhando, quadro de acompanhamento e área de entrada destacada.
 - Navegação entre visão geral, câmeras, alertas e configurações.
 - Câmeras e eventos simulados para demonstração.
 - Criação de um evento fictício pelo botão **Simular evento**.
